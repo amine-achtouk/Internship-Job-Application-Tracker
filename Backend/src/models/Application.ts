@@ -13,4 +13,7 @@ const ApplicationSchema = new Schema(
 
     },{timestamps: true,});
 
+ApplicationSchema.index({ user: 1, company: 1, role: 1 });
+ApplicationSchema.index({ user: 1, status: 1 });
+
 export default model("Application", ApplicationSchema);

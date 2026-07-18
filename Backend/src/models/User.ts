@@ -6,4 +6,6 @@ const userSchema = new Schema({
     password: { type: String, required: true, select: false, },
 }, { timestamps: true })
 
+userSchema.index({ email: 1 });
+
 export default model("User", userSchema);
